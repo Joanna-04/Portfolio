@@ -106,6 +106,7 @@
         <button class="chip active" data-filter="all" aria-pressed="true">All</button>
         <button class="chip" data-filter="uiux" aria-pressed="false">UI/UX</button>
         <button class="chip" data-filter="graphic" aria-pressed="false">Graphic Design</button>
+        <button class="chip" data-filter="web" aria-pressed="false">Web Development</button>
       </div>
       <div class="grid">
 
@@ -186,6 +187,19 @@
           </div>
         </article>
 
+        <article class="card" data-category="web">
+          <img class="card-thumb" src="images/borneokraf.png" loading="lazy"
+            alt="Homepage of the BorneoKraf online store, showing a patterned Sarawak textile">
+          <p class="card-type">Web Application Development (Group Project)</p>
+          <h3>BorneoKraf Online Store</h3>
+          <p>A group-built online store for Sarawak crafts. I built the checkout and payment module.</p>
+          <div class="card-actions">
+            <button class="link-btn"
+              data-details="BorneoKraf is an online store for Sarawak crafts, built by a team of seven for Web Application Development. It uses HTML, CSS and JavaScript on the front end with a PHP backend and a database, and the team added protections such as password hashing, prepared statements and CSRF tokens. My part was checkout and payment: a dummy payment and order processing flow, stock verification during checkout, a receipt with an email notification, and order history integration.">Details</button>
+              <a class="link-btn" href="https://borneokraf.helioho.st/" target="_blank" rel="noopener noreferrer">View project<span class="sr-only"> (opens in a new tab)</span></a>
+          </div>
+        </article>
+
       </div>
     </section>
 
@@ -206,6 +220,8 @@
             <a class="contact-btn" href="mailto:joannamaryabel04@gmail.com">Send Email</a>
             <a class="contact-btn" href="https://github.com/Joanna-04" target="_blank"
               rel="noopener noreferrer">GitHub<span class="sr-only"> (opens in a new tab)</span></a>
+            <a class="contact-btn" href="https://www.linkedin.com/in/joanna-mary-767202272" target="_blank"
+              rel="noopener noreferrer">LinkedIn<span class="sr-only"> (opens in a new tab)</span></a>
           </div>
           <p id="copyStatus" role="status"></p>
         </div>
@@ -217,30 +233,14 @@ joannamaryabel04@gmail.com
 <span class="key">&gt; github</span>
 github.com/Joanna-04
 
+<span class="key">&gt; linkedin</span>
+linkedin.com/in/joanna-mary-767202272
+
 <span class="key">&gt; university</span>
 UNIMAS, Malaysia</pre>
         </div>
       </div>
 
-      <div class="contact-card contact-form-wrap">
-        <h3>Or send a message</h3>
-        <form id="contactForm" novalidate>
-          <label for="name">Name</label>
-          <input id="name" name="name" type="text" autocomplete="name" required>
-          <span class="error" id="nameErr" role="alert"></span>
-
-          <label for="email">Email</label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
-          <span class="error" id="emailErr" role="alert"></span>
-
-          <label for="message">Message <small id="count">(0/300)</small></label>
-          <textarea id="message" name="message" rows="5" maxlength="300" required></textarea>
-          <span class="error" id="messageErr" role="alert"></span>
-
-          <button class="btn" type="submit">Send</button>
-          <p id="formStatus" role="status"></p>
-        </form>
-      </div>
     </section>
   </main>
 
